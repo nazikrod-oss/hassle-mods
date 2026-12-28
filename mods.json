@@ -4,8 +4,8 @@
  "launcher": {
   "version": "1.3.0",
   "url": "HassleMods.exe",
-  "sha256": "8006165341589916df0936c746c7336566d15a2aa2669db69c321f875fb4c679",
-  "size": 1566720
+  "sha256": "72236ecf7ed9215356715980e24a359a107c54291a828143f44b6400d3ab17e5",
+  "size": 1567232
  },
  "mods": [
   {
@@ -15,7 +15,8 @@
    "date": "28.12.2026",
    "summary": "Список анимаций на Z открывается в новом окне со значками и избранным. Если зажать Z, появится колесо с любимыми анимациями.",
    "game": [
-    "1d4882d76063819533617eb1aec30e10ad0734ca"
+    "1d4882d76063819533617eb1aec30e10ad0734ca",
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
    ],
    "highlights": [
     {
@@ -66,11 +67,11 @@
   {
    "id": "music",
    "name": "Новая магнитола",
-   "version": "4.3.0",
+   "version": "4.3.1",
    "date": "28.12.2026",
    "summary": "Другой экран музыки: избранное, свои плейлисты, пауза и перемотка. Работает в машине, с бумбоксом и сабвуфером. Меняется только твой экран и звук.",
    "game": [
-    "1d4882d76063819533617eb1aec30e10ad0734ca"
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
    ],
    "highlights": [
     {
@@ -89,10 +90,11 @@
    "files": [
     {
      "name": "pakchunk990-Windows_P.pak",
-     "url": "music-4.3.0-pakchunk990-Windows_P.pak",
-     "sha256": "2fe60ddc2496bdf1d440b70867e60d761407502882d3998d75445c134843be43",
-     "size": 103888,
+     "url": "music-4.3.1-pakchunk990-Windows_P.pak",
+     "sha256": "daf3964ffd4ee89b5d56906f7f670cd4902984640f7ac29867ab4325a448e1ba",
+     "size": 104311,
      "old": [
+      "2fe60ddc2496bdf1d440b70867e60d761407502882d3998d75445c134843be43",
       "4e3019de474aceac9a65b9622297ff8e83edc9ffea548366e83e2d538721ef99",
       "5ada41919eff34793105e16fa1849153b086800a476b1b270e2630172b4a162a",
       "989d7bc02388188b6612e01a3094da23725c503218e2d6f396ffafbf76a13e70",
@@ -101,14 +103,14 @@
     },
     {
      "name": "pakchunk990-Windows_P.ucas",
-     "url": "music-4.3.0-pakchunk990-Windows_P.ucas",
+     "url": "music-4.3.1-pakchunk990-Windows_P.ucas",
      "sha256": "ae985478d2cda333038ed224061b23c4713003a321bad1e8ca3aac6ffb17576f",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk990-Windows_P.utoc",
-     "url": "music-4.3.0-pakchunk990-Windows_P.utoc",
+     "url": "music-4.3.1-pakchunk990-Windows_P.utoc",
      "sha256": "485e7620c9bb642a5015605607b54bf81873bb77cfe439d9e5e3bf4ebae1eb39",
      "size": 240,
      "old": []
@@ -116,7 +118,7 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "music-4.3.0-cover.jpg",
+    "url": "music-4.3.1-cover.jpg",
     "sha256": "cd1de4aadd89f89b94dbd32d21ffb586b591acb575acedb4a150acb4b68145a2",
     "size": 58779
    }
@@ -128,7 +130,8 @@
    "date": "28.12.2026",
    "summary": "Микрофон включается сам, когда ты говоришь, а клавиши голоса, рации и мегафона можно поменять. Настройки в игре открываются на F9.",
    "game": [
-    "1d4882d76063819533617eb1aec30e10ad0734ca"
+    "1d4882d76063819533617eb1aec30e10ad0734ca",
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
    ],
    "tool": {
     "name": "HassleVoice.exe",

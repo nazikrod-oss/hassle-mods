@@ -2,10 +2,10 @@
  "schema": 1,
  "donate": "",
  "launcher": {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "url": "HassleMods.exe",
-  "sha256": "0e5765a3ba9295024b859c1c1ddffc6dcf49807456365daf07a9f227f82cf5f6",
-  "size": 1454080
+  "sha256": "1d6ab0c13c5efdcb3268dcd70e7377d0fc90998336b9e49b3b1b8f90da14f687",
+  "size": 1553920
  },
  "mods": [
   {
@@ -126,6 +126,59 @@
     "url": "voice-1.2.0-cover.jpg",
     "sha256": "289766f287431cd53fd88527d4c150544b46e70744d2236092a90652d978c45c",
     "size": 57874
+   }
+  },
+  {
+   "id": "anim",
+   "name": "Анимации",
+   "version": "0.9.0",
+   "date": "28.12.2026",
+   "summary": "Пробная версия. Список анимаций на Z открывается в новом окне с избранным, а если зажать Z, появится колесо с любимыми анимациями.",
+   "game": [
+    "1d4882d76063819533617eb1aec30e10ad0734ca"
+   ],
+   "highlights": [
+    {
+     "title": "Колесо",
+     "text": "Зажми Z, наведи мышь на анимацию и отпусти. Можно нажать цифру от 1 до 8"
+    },
+    {
+     "title": "Избранное",
+     "text": "Отмечай анимации сердечком. Помещается 24, страницы листает колёсико мыши"
+    },
+    {
+     "title": "Сам не мешает",
+     "text": "Если сервер откроет другое окно, оно останется обычным"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk992-Windows_P.pak",
+     "url": "anim-0.9.0-pakchunk992-Windows_P.pak",
+     "sha256": "b3dd09c2d90179e96004d791dcb537da1a6b473980e2837f10881911062c5fe7",
+     "size": 22937,
+     "old": []
+    },
+    {
+     "name": "pakchunk992-Windows_P.ucas",
+     "url": "anim-0.9.0-pakchunk992-Windows_P.ucas",
+     "sha256": "64e7d6b6cd0ae5a20dee91f9d2ed3702668afe9580981d453d294e42873dc9f1",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk992-Windows_P.utoc",
+     "url": "anim-0.9.0-pakchunk992-Windows_P.utoc",
+     "sha256": "1b92cf9b927e793e50b3e66adb6e5a9d220dfe1536f09ebc29689848d3ddf612",
+     "size": 240,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "anim-0.9.0-cover.jpg",
+    "sha256": "e08eae0a83183b8c1a7de3eec3cb01c56f98baebe90e9ab0bc82e9b584df63bd",
+    "size": 38038
    }
   }
  ]

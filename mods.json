@@ -2,10 +2,10 @@
  "schema": 1,
  "donate": "",
  "launcher": {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "url": "HassleMods.exe",
-  "sha256": "00fc0c293d2fda48f59c462b76f6fe2628b34c52d8e44d0407a894e49b1bc932",
-  "size": 969728
+  "sha256": "af551dbb81189ca31907fa1ed8988865a7bbb3fd0f9deb63576258ecafe3b08b",
+  "size": 972800
  },
  "mods": [
   {

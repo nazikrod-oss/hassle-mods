@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "donate": "",
+ "launcher": {
+  "version": "1.0.0",
+  "url": "HassleMods.exe",
+  "sha256": "00fc0c293d2fda48f59c462b76f6fe2628b34c52d8e44d0407a894e49b1bc932",
+  "size": 969728
+ },
+ "mods": [
+  {
+   "id": "music",
+   "name": "Новая магнитола",
+   "version": "4.0.0",
+   "date": "28.12.2026",
+   "summary": "Другой экран музыки в машине: избранное, свои плейлисты, пауза и перемотка. Слышно и видно только тебе, другим игрокам мод не мешает.",
+   "game": [
+    "1d4882d76063819533617eb1aec30e10ad0734ca"
+   ],
+   "highlights": [
+    {
+     "title": "Пауза и перемотка",
+     "text": "Остановить песню и продолжить с того же места или сразу перейти к припеву"
+    },
+    {
+     "title": "Плейлисты",
+     "text": "Собирай свои списки и делись ими с друзьями через код"
+    },
+    {
+     "title": "Избранное и микс",
+     "text": "Сердечко сохраняет песню, а случайный микс ставит 15 штук сразу"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk990-Windows_P.pak",
+     "url": "music-4.0.0-pakchunk990-Windows_P.pak",
+     "sha256": "5ada41919eff34793105e16fa1849153b086800a476b1b270e2630172b4a162a",
+     "size": 86411,
+     "old": [
+      "4e3019de474aceac9a65b9622297ff8e83edc9ffea548366e83e2d538721ef99",
+      "989d7bc02388188b6612e01a3094da23725c503218e2d6f396ffafbf76a13e70",
+      "9ab2fe3d8f0016188cf9e5c55c9dab6040fa72aad9c9dcf1d78a3a2df72b0235"
+     ]
+    },
+    {
+     "name": "pakchunk990-Windows_P.ucas",
+     "url": "music-4.0.0-pakchunk990-Windows_P.ucas",
+     "sha256": "ae985478d2cda333038ed224061b23c4713003a321bad1e8ca3aac6ffb17576f",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk990-Windows_P.utoc",
+     "url": "music-4.0.0-pakchunk990-Windows_P.utoc",
+     "sha256": "485e7620c9bb642a5015605607b54bf81873bb77cfe439d9e5e3bf4ebae1eb39",
+     "size": 240,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "music-4.0.0-cover.jpg",
+    "sha256": "cd1de4aadd89f89b94dbd32d21ffb586b591acb575acedb4a150acb4b68145a2",
+    "size": 58779
+   }
+  }
+ ]
+}

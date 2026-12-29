@@ -2,10 +2,10 @@
  "schema": 1,
  "donate": "",
  "launcher": {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "url": "HassleMods.exe",
-  "sha256": "72236ecf7ed9215356715980e24a359a107c54291a828143f44b6400d3ab17e5",
-  "size": 1567232
+  "sha256": "f856e89e0bbe32dd20714c41e73c233218cad980434084efa8eda5b2a1d069cf",
+  "size": 2120192
  },
  "mods": [
   {
@@ -65,10 +65,66 @@
    }
   },
   {
+   "id": "drive",
+   "name": "Заправка и спидометр",
+   "version": "1.4.0",
+   "date": "29.12.2026",
+   "summary": "На заправке есть кнопка «Полный бак» с литрами и ценой, а топливо в полоске наливается у тебя на глазах. На приборах видны обороты и скорость цифрами у всех машин.",
+   "game": [
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
+   ],
+   "highlights": [
+    {
+     "title": "Полный бак",
+     "text": "Выбери топливо и нажми одну кнопку. Сразу видно литры и цену, можно залить и часть"
+    },
+    {
+     "title": "Живая заправка",
+     "text": "Топливо поднимается волной, рядом бегут литры и рубли. Прибор в машине тоже оживает"
+    },
+    {
+     "title": "Скорость и обороты",
+     "text": "Обороты у всех машин. У высокого класса слева обороты, справа скорость"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk993-Windows_P.pak",
+     "url": "drive-1.4.0-pakchunk993-Windows_P.pak",
+     "sha256": "bd5f43ab67c2892b973922cc6125aaf7f453477b4761792214a845b3a235b090",
+     "size": 25887,
+     "old": [
+      "1f589725a0ca1160f608f98491f4d6ccf96347015de88b84a3581b8bb567f113",
+      "b499081f2883d30238db316853e2ed3c25feb09a6427947d8c584b4baee2a1c7"
+     ]
+    },
+    {
+     "name": "pakchunk993-Windows_P.ucas",
+     "url": "drive-1.4.0-pakchunk993-Windows_P.ucas",
+     "sha256": "9968fb698b2f58d69e5e47914a6c9353aa62d6ec238b025855cc4193d999ccaf",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk993-Windows_P.utoc",
+     "url": "drive-1.4.0-pakchunk993-Windows_P.utoc",
+     "sha256": "95372cbdb30fc23946e75e82b4082a898a65520a64db08e1d81cb2237191eacc",
+     "size": 240,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "drive-1.4.0-cover.jpg",
+    "sha256": "e5ccf73ce324b7fccb6b8cd079ef58d4c3ec6a94a5e5cb03c14ca1fa25e01683",
+    "size": 68754
+   }
+  },
+  {
    "id": "music",
    "name": "Новая магнитола",
-   "version": "4.3.1",
-   "date": "28.12.2026",
+   "version": "4.4.0",
+   "date": "29.12.2026",
    "summary": "Другой экран музыки: избранное, свои плейлисты, пауза и перемотка. Работает в машине, с бумбоксом и сабвуфером. Меняется только твой экран и звук.",
    "game": [
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
@@ -84,33 +140,34 @@
     },
     {
      "title": "Плейлисты",
-     "text": "Собирай свои списки и делись ими с друзьями через код"
+     "text": "Собирай свои списки и делись кодом. Плейлист добавляется дальше, даже если закрыть магнитолу"
     }
    ],
    "files": [
     {
      "name": "pakchunk990-Windows_P.pak",
-     "url": "music-4.3.1-pakchunk990-Windows_P.pak",
-     "sha256": "daf3964ffd4ee89b5d56906f7f670cd4902984640f7ac29867ab4325a448e1ba",
-     "size": 104311,
+     "url": "music-4.4.0-pakchunk990-Windows_P.pak",
+     "sha256": "f099ade635a0e414e73a917aef18be724607293df73404f75ff7b0d6c3117169",
+     "size": 108364,
      "old": [
       "2fe60ddc2496bdf1d440b70867e60d761407502882d3998d75445c134843be43",
       "4e3019de474aceac9a65b9622297ff8e83edc9ffea548366e83e2d538721ef99",
       "5ada41919eff34793105e16fa1849153b086800a476b1b270e2630172b4a162a",
       "989d7bc02388188b6612e01a3094da23725c503218e2d6f396ffafbf76a13e70",
-      "9ab2fe3d8f0016188cf9e5c55c9dab6040fa72aad9c9dcf1d78a3a2df72b0235"
+      "9ab2fe3d8f0016188cf9e5c55c9dab6040fa72aad9c9dcf1d78a3a2df72b0235",
+      "daf3964ffd4ee89b5d56906f7f670cd4902984640f7ac29867ab4325a448e1ba"
      ]
     },
     {
      "name": "pakchunk990-Windows_P.ucas",
-     "url": "music-4.3.1-pakchunk990-Windows_P.ucas",
+     "url": "music-4.4.0-pakchunk990-Windows_P.ucas",
      "sha256": "ae985478d2cda333038ed224061b23c4713003a321bad1e8ca3aac6ffb17576f",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk990-Windows_P.utoc",
-     "url": "music-4.3.1-pakchunk990-Windows_P.utoc",
+     "url": "music-4.4.0-pakchunk990-Windows_P.utoc",
      "sha256": "485e7620c9bb642a5015605607b54bf81873bb77cfe439d9e5e3bf4ebae1eb39",
      "size": 240,
      "old": []
@@ -118,7 +175,7 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "music-4.3.1-cover.jpg",
+    "url": "music-4.4.0-cover.jpg",
     "sha256": "cd1de4aadd89f89b94dbd32d21ffb586b591acb575acedb4a150acb4b68145a2",
     "size": 58779
    }
@@ -126,8 +183,8 @@
   {
    "id": "voice",
    "name": "Голосовой чат",
-   "version": "1.2.0",
-   "date": "28.12.2026",
+   "version": "1.2.1",
+   "date": "29.12.2026",
    "summary": "Микрофон включается сам, когда ты говоришь, а клавиши голоса, рации и мегафона можно поменять. Настройки в игре открываются на F9.",
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
@@ -135,8 +192,8 @@
    ],
    "tool": {
     "name": "HassleVoice.exe",
-    "url": "voice-1.2.0-HassleVoice.exe",
-    "sha256": "a16abca6576445c5774bbd5e355a679ee72f08249ec55492e3f037efc7b87e11",
+    "url": "voice-1.2.1-HassleVoice.exe",
+    "sha256": "b39227da79fdb108da795b57051f7ef38c30643f5d3779ae64cfc1b452313320",
     "size": 377856
    },
    "highlights": [
@@ -150,13 +207,13 @@
     },
     {
      "title": "Помощник",
-     "text": "Включается кнопкой «Играть». Измеряет громкость, звук не записывает и не отправляет"
+     "text": "Включается кнопкой «Играть» или сам, это есть в настройках. Звук не записывает и не отправляет"
     }
    ],
    "files": [
     {
      "name": "pakchunk991-Windows_P.pak",
-     "url": "voice-1.2.0-pakchunk991-Windows_P.pak",
+     "url": "voice-1.2.1-pakchunk991-Windows_P.pak",
      "sha256": "6c1915b5c05e24c2df688bcaaafd18f6b0803d7fe78aeae96daa263ac409e0d9",
      "size": 21377,
      "old": [
@@ -166,14 +223,14 @@
     },
     {
      "name": "pakchunk991-Windows_P.ucas",
-     "url": "voice-1.2.0-pakchunk991-Windows_P.ucas",
+     "url": "voice-1.2.1-pakchunk991-Windows_P.ucas",
      "sha256": "a7ab6e47bdda1f26d065128e5bba8c2fd00b5fafc58f7273a19eea483d06a4f0",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk991-Windows_P.utoc",
-     "url": "voice-1.2.0-pakchunk991-Windows_P.utoc",
+     "url": "voice-1.2.1-pakchunk991-Windows_P.utoc",
      "sha256": "e06615f0ac348c7f1cfbaa8e63a29df43a749b942752e16428e45a35ac5c596d",
      "size": 240,
      "old": []
@@ -181,9 +238,68 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "voice-1.2.0-cover.jpg",
+    "url": "voice-1.2.1-cover.jpg",
     "sha256": "289766f287431cd53fd88527d4c150544b46e70744d2236092a90652d978c45c",
     "size": 57874
+   }
+  },
+  {
+   "id": "wheel",
+   "name": "Руль и джойстик",
+   "version": "1.0.0",
+   "date": "29.12.2026",
+   "summary": "Играй с рулём, педалями или джойстиком. Меню на F4: что крутить и что нажимать, выбираешь сам, а газ, тормоз и поворот видно сразу.",
+   "game": [
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
+   ],
+   "tool": {
+    "name": "HassleWheel.exe",
+    "url": "wheel-1.0.0-HassleWheel.exe",
+    "sha256": "03775b2052619f9608acac5e47756ab93cbf72e7ca16c8c911838bf29b496ed6",
+    "size": 398336
+   },
+   "highlights": [
+    {
+     "title": "Настройка по шагам",
+     "text": "Меню просит повернуть руль, нажать газ, тормоз и ручник. После этого можно ехать"
+    },
+    {
+     "title": "Свои кнопки",
+     "text": "Любая кнопка руля может включать поворотники, фары, сигнал, ремень и другое"
+    },
+    {
+     "title": "Плавный ход",
+     "text": "Нужен драйвер ViGEmBus. Без него руль работает как клавиши W, A, S, D"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk995-Windows_P.pak",
+     "url": "wheel-1.0.0-pakchunk995-Windows_P.pak",
+     "sha256": "d410bbf916aaeb53133b076fe0936258825bb02f1b4f4a4b1b1b2f9ee01d2874",
+     "size": 20152,
+     "old": []
+    },
+    {
+     "name": "pakchunk995-Windows_P.ucas",
+     "url": "wheel-1.0.0-pakchunk995-Windows_P.ucas",
+     "sha256": "ccd7e3b94614894a1131e68d15303e19ff35f41c642fddae8c75aa9afd6660ad",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk995-Windows_P.utoc",
+     "url": "wheel-1.0.0-pakchunk995-Windows_P.utoc",
+     "sha256": "1c470c96836f36701aa8d2450c61e6f38ef7c56289a86d7af8d388b87afbf7a2",
+     "size": 240,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "wheel-1.0.0-cover.jpg",
+    "sha256": "bd07f1c067b6762c6ab27b6693694e81f6ecc377645608e556feb80cfa89202c",
+    "size": 27689
    }
   }
  ]

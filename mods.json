@@ -2,10 +2,10 @@
  "schema": 1,
  "donate": "",
  "launcher": {
-  "version": "1.4.0",
+  "version": "1.9.2",
   "url": "HassleMods.exe",
-  "sha256": "f856e89e0bbe32dd20714c41e73c233218cad980434084efa8eda5b2a1d069cf",
-  "size": 2120192
+  "sha256": "95b56bd4802882f534e09f12041bd33afae61a1d646e3328d4f3776be995f913",
+  "size": 3209728
  },
  "mods": [
   {
@@ -16,7 +16,8 @@
    "summary": "Список анимаций на Z открывается в новом окне со значками и избранным. Если зажать Z, появится колесо с любимыми анимациями.",
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
-    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
    ],
    "highlights": [
     {
@@ -65,13 +66,73 @@
    }
   },
   {
+   "id": "drag",
+   "name": "Драг",
+   "version": "1.1.0",
+   "date": "30.12.2026",
+   "summary": "Приложение для телефона в игре. Прибор со стартовыми огнями засекает разгон и 402 метра, рисует график и сравнивает с рекордом.",
+   "game": [
+    "1d4882d76063819533617eb1aec30e10ad0734ca",
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
+   ],
+   "phone": true,
+   "highlights": [
+    {
+     "title": "Сам засекает",
+     "text": "Остановись и жми газ. Все замеры, от разгона до сотни до 402 метров, идут за один заезд"
+    },
+    {
+     "title": "Рекорды",
+     "text": "Телефон помнит лучшие результаты и семь последних заездов"
+    },
+    {
+     "title": "Без телефона",
+     "text": "Включи переключатель внизу, и время появится прямо на экране"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk997-Windows_P.pak",
+     "url": "drag-1.1.0-pakchunk997-Windows_P.pak",
+     "sha256": "e8110124796c33090b882f97819eea4e54409ef6d8e0804f46d84c0fb3cbbb4f",
+     "size": 33306,
+     "old": [
+      "91c9b3eab483ef74c16d0104a4040110b3cda40df988c8cca560f587711ac915"
+     ]
+    },
+    {
+     "name": "pakchunk997-Windows_P.ucas",
+     "url": "drag-1.1.0-pakchunk997-Windows_P.ucas",
+     "sha256": "1f4b7f28f1aaf37188b70556a0a85070cc2a83f99a2e48465ca9e90f1d96355b",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk997-Windows_P.utoc",
+     "url": "drag-1.1.0-pakchunk997-Windows_P.utoc",
+     "sha256": "5ba835c6bc67b6b482c1205625bd17bc1ca8d6ffdcae65683259d0a8ad78a062",
+     "size": 240,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "drag-1.1.0-cover.jpg",
+    "sha256": "485f300499d554a25ac9f9b8617e4abcc65e6571b4d83bf0d86d8ad4d225e759",
+    "size": 64876
+   }
+  },
+  {
    "id": "drive",
    "name": "Заправка и спидометр",
-   "version": "1.4.0",
-   "date": "29.12.2026",
-   "summary": "На заправке есть кнопка «Полный бак» с литрами и ценой, а топливо в полоске наливается у тебя на глазах. На приборах видны обороты и скорость цифрами у всех машин.",
+   "version": "1.5.0",
+   "date": "30.12.2026",
+   "summary": "На заправке есть кнопка «Полный бак» с литрами и ценой, видно, как топливо течёт в машину, а в конце окно закрывается само. На приборах видны обороты и скорость цифрами у всех машин.",
    "game": [
-    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
+    "1d4882d76063819533617eb1aec30e10ad0734ca",
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
    ],
    "highlights": [
     {
@@ -80,7 +141,7 @@
     },
     {
      "title": "Живая заправка",
-     "text": "Топливо поднимается волной, рядом бегут литры и рубли. Прибор в машине тоже оживает"
+     "text": "Топливо бежит по шлангу в бак. Когда готово, машина уезжает, а окно закрывается само"
     },
     {
      "title": "Скорость и обороты",
@@ -90,24 +151,25 @@
    "files": [
     {
      "name": "pakchunk993-Windows_P.pak",
-     "url": "drive-1.4.0-pakchunk993-Windows_P.pak",
-     "sha256": "bd5f43ab67c2892b973922cc6125aaf7f453477b4761792214a845b3a235b090",
-     "size": 25887,
+     "url": "drive-1.5.0-pakchunk993-Windows_P.pak",
+     "sha256": "0a8e2a5667bad8ab50538eaa3619db5961e3c686aca399e9196d1cc6baef057c",
+     "size": 33274,
      "old": [
       "1f589725a0ca1160f608f98491f4d6ccf96347015de88b84a3581b8bb567f113",
-      "b499081f2883d30238db316853e2ed3c25feb09a6427947d8c584b4baee2a1c7"
+      "b499081f2883d30238db316853e2ed3c25feb09a6427947d8c584b4baee2a1c7",
+      "bd5f43ab67c2892b973922cc6125aaf7f453477b4761792214a845b3a235b090"
      ]
     },
     {
      "name": "pakchunk993-Windows_P.ucas",
-     "url": "drive-1.4.0-pakchunk993-Windows_P.ucas",
+     "url": "drive-1.5.0-pakchunk993-Windows_P.ucas",
      "sha256": "9968fb698b2f58d69e5e47914a6c9353aa62d6ec238b025855cc4193d999ccaf",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk993-Windows_P.utoc",
-     "url": "drive-1.4.0-pakchunk993-Windows_P.utoc",
+     "url": "drive-1.5.0-pakchunk993-Windows_P.utoc",
      "sha256": "95372cbdb30fc23946e75e82b4082a898a65520a64db08e1d81cb2237191eacc",
      "size": 240,
      "old": []
@@ -115,24 +177,88 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "drive-1.4.0-cover.jpg",
-    "sha256": "e5ccf73ce324b7fccb6b8cd079ef58d4c3ec6a94a5e5cb03c14ca1fa25e01683",
-    "size": 68754
+    "url": "drive-1.5.0-cover.jpg",
+    "sha256": "38928b752b2f8b989cc2c27cae0eafc38103f57d71787b4535d62430334dee26",
+    "size": 79173
+   }
+  },
+  {
+   "id": "games",
+   "name": "Мини-игры",
+   "version": "1.0.0",
+   "date": "30.12.2026",
+   "summary": "Приложение для телефона в игре: змейка, 2048 и гонка. Можно скоротать время в очереди на работу или в дороге пассажиром.",
+   "game": [
+    "1d4882d76063819533617eb1aec30e10ad0734ca",
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
+   ],
+   "phone": true,
+   "highlights": [
+    {
+     "title": "Три игры",
+     "text": "Змейка, 2048 и гонка, где надо объезжать машины. Чем дальше, тем быстрее"
+    },
+    {
+     "title": "Стрелки или мышь",
+     "text": "Играй стрелками или мышкой. Убрал телефон, и игра сама встала на паузу"
+    },
+    {
+     "title": "Рекорды",
+     "text": "Телефон помнит лучшие результаты, а партия в 2048 продолжится и завтра"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk998-Windows_P.pak",
+     "url": "games-1.0.0-pakchunk998-Windows_P.pak",
+     "sha256": "3aa80658eddac0a9b6deadf4206b8dcfa7d175591bb5fea615c8ca1c5e4150c9",
+     "size": 31503,
+     "old": []
+    },
+    {
+     "name": "pakchunk998-Windows_P.ucas",
+     "url": "games-1.0.0-pakchunk998-Windows_P.ucas",
+     "sha256": "a61d6cc453070ff7f46c167166347e65cd810906766b81b5e0d64134259b2ede",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk998-Windows_P.utoc",
+     "url": "games-1.0.0-pakchunk998-Windows_P.utoc",
+     "sha256": "5852f3ac3ac3da5021b101dae4f4a103c840b769975e15e2f47bda0b7527c387",
+     "size": 240,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "games-1.0.0-cover.jpg",
+    "sha256": "89561a1727ac770aacea3e390afb9863982adb88f38f9dd6eec95030b1b8c5cc",
+    "size": 76460
    }
   },
   {
    "id": "music",
    "name": "Новая магнитола",
-   "version": "4.4.0",
-   "date": "29.12.2026",
+   "version": "4.5.0",
+   "date": "30.12.2026",
    "summary": "Другой экран музыки: избранное, свои плейлисты, пауза и перемотка. Работает в машине, с бумбоксом и сабвуфером. Меняется только твой экран и звук.",
    "game": [
-    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
    ],
+   "tool": {
+    "name": "HassleMusic.exe",
+    "url": "music-4.5.0-HassleMusic.exe",
+    "sha256": "5be244704711c26be269c0140546688c5fb0276c3a2f8543e312b70e148fb5b5",
+    "size": 381440
+   },
+   "autorun": true,
    "highlights": [
     {
-     "title": "Свои клавиши",
-     "text": "Следующая песня и пауза одной клавишей, магнитолу открывать не нужно"
+     "title": "Без зацикливания",
+     "text": "Если сервер обрывает песню, помощник докачивает её сам, и она играет до конца"
     },
     {
      "title": "Песни автора",
@@ -146,28 +272,29 @@
    "files": [
     {
      "name": "pakchunk990-Windows_P.pak",
-     "url": "music-4.4.0-pakchunk990-Windows_P.pak",
-     "sha256": "f099ade635a0e414e73a917aef18be724607293df73404f75ff7b0d6c3117169",
-     "size": 108364,
+     "url": "music-4.5.0-pakchunk990-Windows_P.pak",
+     "sha256": "b2d246d6f0fad22f1c8e8ce9ddf9de9953c913b1227a2435becece36879c061e",
+     "size": 112520,
      "old": [
       "2fe60ddc2496bdf1d440b70867e60d761407502882d3998d75445c134843be43",
       "4e3019de474aceac9a65b9622297ff8e83edc9ffea548366e83e2d538721ef99",
       "5ada41919eff34793105e16fa1849153b086800a476b1b270e2630172b4a162a",
       "989d7bc02388188b6612e01a3094da23725c503218e2d6f396ffafbf76a13e70",
       "9ab2fe3d8f0016188cf9e5c55c9dab6040fa72aad9c9dcf1d78a3a2df72b0235",
-      "daf3964ffd4ee89b5d56906f7f670cd4902984640f7ac29867ab4325a448e1ba"
+      "daf3964ffd4ee89b5d56906f7f670cd4902984640f7ac29867ab4325a448e1ba",
+      "f099ade635a0e414e73a917aef18be724607293df73404f75ff7b0d6c3117169"
      ]
     },
     {
      "name": "pakchunk990-Windows_P.ucas",
-     "url": "music-4.4.0-pakchunk990-Windows_P.ucas",
+     "url": "music-4.5.0-pakchunk990-Windows_P.ucas",
      "sha256": "ae985478d2cda333038ed224061b23c4713003a321bad1e8ca3aac6ffb17576f",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk990-Windows_P.utoc",
-     "url": "music-4.4.0-pakchunk990-Windows_P.utoc",
+     "url": "music-4.5.0-pakchunk990-Windows_P.utoc",
      "sha256": "485e7620c9bb642a5015605607b54bf81873bb77cfe439d9e5e3bf4ebae1eb39",
      "size": 240,
      "old": []
@@ -175,9 +302,76 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "music-4.4.0-cover.jpg",
+    "url": "music-4.5.0-cover.jpg",
     "sha256": "cd1de4aadd89f89b94dbd32d21ffb586b591acb575acedb4a150acb4b68145a2",
     "size": 58779
+   }
+  },
+  {
+   "id": "queue",
+   "name": "Сигнал очереди",
+   "version": "1.2.1",
+   "date": "30.12.2026",
+   "summary": "Подаёт звук, когда подходит твоя очередь на сервер. Можно свернуть игру и заниматься своими делами.",
+   "game": [
+    "1d4882d76063819533617eb1aec30e10ad0734ca",
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
+   ],
+   "tool": {
+    "name": "HassleQueue.exe",
+    "url": "queue-1.2.1-HassleQueue.exe",
+    "sha256": "4f98a1cc6ea04a04b05769014af7b04df0f5e7e0a3fd4cb5f3f0b548810ebbf8",
+    "size": 382976
+   },
+   "autorun": true,
+   "highlights": [
+    {
+     "title": "Вовремя",
+     "text": "Сам выбираешь, когда звучать: осталось 50, 10, 3 или другое место, и когда зашёл"
+    },
+    {
+     "title": "Слышно всегда",
+     "text": "Работает и со свёрнутой игрой. Громкость и наушники или колонки выбираешь сам"
+    },
+    {
+     "title": "Всё само",
+     "text": "Помощник запускается вместе с этим лаунчером, а изменить всё можно кнопкой «Настроить»"
+    }
+   ],
+   "setup": true,
+   "files": [
+    {
+     "name": "pakchunk996-Windows_P.pak",
+     "url": "queue-1.2.1-pakchunk996-Windows_P.pak",
+     "sha256": "a5e07ceb3e62ea162c92846c4a8599f9e15d382da5f2e99ebc81b481b6274404",
+     "size": 12333,
+     "old": [
+      "1bdd25217e88108fbaf5ce5b3ad3434a2fe9ccdc708b4316af79a2ce2df9712e",
+      "7a46a623defec38f8d5f7b1fa9d65bbfd6951359fbdbaa55f5240cef8d9ce561",
+      "a51096e01a2e31b845dd74dcca75cce30b258f9d82b3007312ff06cd94db0686"
+     ]
+    },
+    {
+     "name": "pakchunk996-Windows_P.ucas",
+     "url": "queue-1.2.1-pakchunk996-Windows_P.ucas",
+     "sha256": "086421e83aa77f29baf0c48f3c01808507de51bf6e9b2394c4dcb77bcd6df0b0",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk996-Windows_P.utoc",
+     "url": "queue-1.2.1-pakchunk996-Windows_P.utoc",
+     "sha256": "eb7e4862a291743994d01b900af38b8250c60a3710a5b74ac1741c80ef00b041",
+     "size": 240,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "queue-1.2.1-cover.jpg",
+    "sha256": "7c525db6652ea0aaf931cd1e90b54351cddd46c3aa1a452747586c789629813d",
+    "size": 45089
    }
   },
   {
@@ -188,7 +382,8 @@
    "summary": "Микрофон включается сам, когда ты говоришь, а клавиши голоса, рации и мегафона можно поменять. Настройки в игре открываются на F9.",
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
-    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
    ],
    "tool": {
     "name": "HassleVoice.exe",
@@ -246,17 +441,19 @@
   {
    "id": "wheel",
    "name": "Руль и джойстик",
-   "version": "1.0.0",
-   "date": "29.12.2026",
-   "summary": "Играй с рулём, педалями или джойстиком. Меню на F4: что крутить и что нажимать, выбираешь сам, а газ, тормоз и поворот видно сразу.",
+   "version": "1.3.0",
+   "date": "30.12.2026",
+   "summary": "Играй с рулём, педалями или джойстиком. Меню на F4: что крутить и что нажимать, выбираешь сам. Вышел из машины, и левый стик ходит, а правый крутит камеру.",
    "game": [
-    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a"
+    "1d4882d76063819533617eb1aec30e10ad0734ca",
+    "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
+    "bd3d554aad976d7bd09f77073b889460ef199261"
    ],
    "tool": {
     "name": "HassleWheel.exe",
-    "url": "wheel-1.0.0-HassleWheel.exe",
-    "sha256": "03775b2052619f9608acac5e47756ab93cbf72e7ca16c8c911838bf29b496ed6",
-    "size": 398336
+    "url": "wheel-1.3.0-HassleWheel.exe",
+    "sha256": "d8d8dcaffdbf9c56e26954e7b75dfd8c4790e5af6b24f4065937bc23b6712ed3",
+    "size": 403968
    },
    "highlights": [
     {
@@ -264,8 +461,8 @@
      "text": "Меню просит повернуть руль, нажать газ, тормоз и ручник. После этого можно ехать"
     },
     {
-     "title": "Свои кнопки",
-     "text": "Любая кнопка руля может включать поворотники, фары, сигнал, ремень и другое"
+     "title": "Пешком тоже",
+     "text": "Левый стик ходит, правый крутит камеру. Правый курок прыгает, левый бежит"
     },
     {
      "title": "Плавный ход",
@@ -275,21 +472,26 @@
    "files": [
     {
      "name": "pakchunk995-Windows_P.pak",
-     "url": "wheel-1.0.0-pakchunk995-Windows_P.pak",
-     "sha256": "d410bbf916aaeb53133b076fe0936258825bb02f1b4f4a4b1b1b2f9ee01d2874",
-     "size": 20152,
-     "old": []
+     "url": "wheel-1.3.0-pakchunk995-Windows_P.pak",
+     "sha256": "10b02abaa5c51124def40cf08ac7062cb22a4287cd7154129d7bc971e1412639",
+     "size": 21806,
+     "old": [
+      "738624f716c50c1795af1a6d3f1a453e340a5ebf928aa5f94f655a06144b1d4c",
+      "cd4ed96822d59b9c0fffffd998c82691bf07cc6b6b252ad7e341b2ee1a5527a8",
+      "d410bbf916aaeb53133b076fe0936258825bb02f1b4f4a4b1b1b2f9ee01d2874",
+      "fa9f3ed0c9768732b9c37d7381e731466c74dcedce4f4e535e7ad6fd08bf63c1"
+     ]
     },
     {
      "name": "pakchunk995-Windows_P.ucas",
-     "url": "wheel-1.0.0-pakchunk995-Windows_P.ucas",
+     "url": "wheel-1.3.0-pakchunk995-Windows_P.ucas",
      "sha256": "ccd7e3b94614894a1131e68d15303e19ff35f41c642fddae8c75aa9afd6660ad",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk995-Windows_P.utoc",
-     "url": "wheel-1.0.0-pakchunk995-Windows_P.utoc",
+     "url": "wheel-1.3.0-pakchunk995-Windows_P.utoc",
      "sha256": "1c470c96836f36701aa8d2450c61e6f38ef7c56289a86d7af8d388b87afbf7a2",
      "size": 240,
      "old": []
@@ -297,7 +499,7 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "wheel-1.0.0-cover.jpg",
+    "url": "wheel-1.3.0-cover.jpg",
     "sha256": "bd07f1c067b6762c6ab27b6693694e81f6ecc377645608e556feb80cfa89202c",
     "size": 27689
    }

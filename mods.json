@@ -2,10 +2,10 @@
  "schema": 1,
  "donate": "",
  "launcher": {
-  "version": "1.9.2",
+  "version": "1.9.6",
   "url": "HassleMods.exe",
-  "sha256": "95b56bd4802882f534e09f12041bd33afae61a1d646e3328d4f3776be995f913",
-  "size": 3209728
+  "sha256": "91383a84c10640724dd60d185b41deee533e1dd0cf57219aca08b64fd0168c85",
+  "size": 4733440
  },
  "mods": [
   {
@@ -17,7 +17,8 @@
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "highlights": [
     {
@@ -33,6 +34,7 @@
      "text": "Если сервер откроет другое окно, оно останется обычным"
     }
    ],
+   "status": "Окно и колесо открываются в игре. Последние правки колеса ещё проверяются.",
    "files": [
     {
      "name": "pakchunk992-Windows_P.pak",
@@ -74,7 +76,8 @@
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "phone": true,
    "highlights": [
@@ -91,6 +94,7 @@
      "text": "Включи переключатель внизу, и время появится прямо на экране"
     }
    ],
+   "status": "В игре ещё не проверено, только на тестах.",
    "files": [
     {
      "name": "pakchunk997-Windows_P.pak",
@@ -126,50 +130,61 @@
   {
    "id": "drive",
    "name": "Заправка и спидометр",
-   "version": "1.5.0",
-   "date": "30.12.2026",
-   "summary": "На заправке есть кнопка «Полный бак» с литрами и ценой, видно, как топливо течёт в машину, а в конце окно закрывается само. На приборах видны обороты и скорость цифрами у всех машин.",
+   "version": "1.7.6",
+   "date": "01.01.2027",
+   "summary": "Кнопка «Полный бак» на заправке, скорость и обороты цифрами, знак камеры с ограничением, HP машин полоской после команды /dl и часы внизу экрана.",
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "highlights": [
     {
+     "title": "Знак камеры",
+     "text": "У спидометра мигает крупная камера. Если место знакомое, вместо неё лимит: 200, в Южном 100. У радаров ДПС лимит не пишется"
+    },
+    {
+     "title": "HP машин",
+     "text": "Введи /dl: над машинами будет полоска HP. Перед поломкой цифры краснеют и мигают"
+    },
+    {
      "title": "Полный бак",
-     "text": "Выбери топливо и нажми одну кнопку. Сразу видно литры и цену, можно залить и часть"
-    },
-    {
-     "title": "Живая заправка",
-     "text": "Топливо бежит по шлангу в бак. Когда готово, машина уезжает, а окно закрывается само"
-    },
-    {
-     "title": "Скорость и обороты",
-     "text": "Обороты у всех машин. У высокого класса слева обороты, справа скорость"
+     "text": "Выбери топливо и нажми одну кнопку. Топливо бежит по шлангу, а окно закроется само"
     }
    ],
+   "status": "Спидометр проверен в игре. Новая анимация заправки и полоска HP ещё проверяются.",
    "files": [
     {
      "name": "pakchunk993-Windows_P.pak",
-     "url": "drive-1.5.0-pakchunk993-Windows_P.pak",
-     "sha256": "0a8e2a5667bad8ab50538eaa3619db5961e3c686aca399e9196d1cc6baef057c",
-     "size": 33274,
+     "url": "drive-1.7.6-pakchunk993-Windows_P.pak",
+     "sha256": "77feaff592aa2ca8de5ebdfc37d3631795837fb0a607186605b1a26f74c62094",
+     "size": 58724,
      "old": [
+      "0a8e2a5667bad8ab50538eaa3619db5961e3c686aca399e9196d1cc6baef057c",
+      "16e2d9cd5ef75020ccc4a8049990a5d55e4edb1314e66b8882acd22ec434be10",
       "1f589725a0ca1160f608f98491f4d6ccf96347015de88b84a3581b8bb567f113",
+      "1f866187e702d1549135672f425385305537d75c112323e12b90e417452e867d",
+      "44ccd5548ebd352e33d866f93b5ca87d614437cc1b35644a01d16e3e1368ccbd",
+      "a802d4b65f1d5a10a0861e499a52effb206b62ff919277fbf300e2ce411fb571",
+      "ae89e1c3635a77ddcaf89f8c2819cb9fdf685851fa02bd6abdce7f2509f21e91",
       "b499081f2883d30238db316853e2ed3c25feb09a6427947d8c584b4baee2a1c7",
-      "bd5f43ab67c2892b973922cc6125aaf7f453477b4761792214a845b3a235b090"
+      "bd5f43ab67c2892b973922cc6125aaf7f453477b4761792214a845b3a235b090",
+      "cd8a13ea1e6e4b48dbf2b2b419f7aa47a45ff5cc45b5d23b7696bad6e8baa89d",
+      "d2e7f1309050f67fc710c7f7112e4fae3546ce24c750d11b8bdd4b6b428c1c02",
+      "fbfc2c60881df53e04b81b1826c8df55f66cfb7063774f88b998055d2d6282d2"
      ]
     },
     {
      "name": "pakchunk993-Windows_P.ucas",
-     "url": "drive-1.5.0-pakchunk993-Windows_P.ucas",
+     "url": "drive-1.7.6-pakchunk993-Windows_P.ucas",
      "sha256": "9968fb698b2f58d69e5e47914a6c9353aa62d6ec238b025855cc4193d999ccaf",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk993-Windows_P.utoc",
-     "url": "drive-1.5.0-pakchunk993-Windows_P.utoc",
+     "url": "drive-1.7.6-pakchunk993-Windows_P.utoc",
      "sha256": "95372cbdb30fc23946e75e82b4082a898a65520a64db08e1d81cb2237191eacc",
      "size": 240,
      "old": []
@@ -177,7 +192,7 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "drive-1.5.0-cover.jpg",
+    "url": "drive-1.7.6-cover.jpg",
     "sha256": "38928b752b2f8b989cc2c27cae0eafc38103f57d71787b4535d62430334dee26",
     "size": 79173
    }
@@ -191,7 +206,8 @@
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "phone": true,
    "highlights": [
@@ -208,6 +224,7 @@
      "text": "Телефон помнит лучшие результаты, а партия в 2048 продолжится и завтра"
     }
    ],
+   "status": "В игре ещё не проверено, только на тестах.",
    "files": [
     {
      "name": "pakchunk998-Windows_P.pak",
@@ -241,17 +258,18 @@
   {
    "id": "music",
    "name": "Новая магнитола",
-   "version": "4.5.0",
-   "date": "30.12.2026",
+   "version": "4.5.1",
+   "date": "01.01.2027",
    "summary": "Другой экран музыки: избранное, свои плейлисты, пауза и перемотка. Работает в машине, с бумбоксом и сабвуфером. Меняется только твой экран и звук.",
    "game": [
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "tool": {
     "name": "HassleMusic.exe",
-    "url": "music-4.5.0-HassleMusic.exe",
-    "sha256": "5be244704711c26be269c0140546688c5fb0276c3a2f8543e312b70e148fb5b5",
+    "url": "music-4.5.1-HassleMusic.exe",
+    "sha256": "86822f0b728a34e3c4a4f99f7db30433d9ed4df5bcf4946cacdb426cda22edf0",
     "size": 381440
    },
    "autorun": true,
@@ -269,10 +287,11 @@
      "text": "Собирай свои списки и делись кодом. Плейлист добавляется дальше, даже если закрыть магнитолу"
     }
    ],
+   "status": "Плеер проверен в игре. Последнее исправление зацикливания песен ещё проверяется.",
    "files": [
     {
      "name": "pakchunk990-Windows_P.pak",
-     "url": "music-4.5.0-pakchunk990-Windows_P.pak",
+     "url": "music-4.5.1-pakchunk990-Windows_P.pak",
      "sha256": "b2d246d6f0fad22f1c8e8ce9ddf9de9953c913b1227a2435becece36879c061e",
      "size": 112520,
      "old": [
@@ -287,14 +306,14 @@
     },
     {
      "name": "pakchunk990-Windows_P.ucas",
-     "url": "music-4.5.0-pakchunk990-Windows_P.ucas",
+     "url": "music-4.5.1-pakchunk990-Windows_P.ucas",
      "sha256": "ae985478d2cda333038ed224061b23c4713003a321bad1e8ca3aac6ffb17576f",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk990-Windows_P.utoc",
-     "url": "music-4.5.0-pakchunk990-Windows_P.utoc",
+     "url": "music-4.5.1-pakchunk990-Windows_P.utoc",
      "sha256": "485e7620c9bb642a5015605607b54bf81873bb77cfe439d9e5e3bf4ebae1eb39",
      "size": 240,
      "old": []
@@ -302,7 +321,7 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "music-4.5.0-cover.jpg",
+    "url": "music-4.5.1-cover.jpg",
     "sha256": "cd1de4aadd89f89b94dbd32d21ffb586b591acb575acedb4a150acb4b68145a2",
     "size": 58779
    }
@@ -316,7 +335,8 @@
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "tool": {
     "name": "HassleQueue.exe",
@@ -340,6 +360,7 @@
     }
    ],
    "setup": true,
+   "status": "Проверено в игре: номер места приходит, сигналы звучат.",
    "files": [
     {
      "name": "pakchunk996-Windows_P.pak",
@@ -383,7 +404,8 @@
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "tool": {
     "name": "HassleVoice.exe",
@@ -405,6 +427,7 @@
      "text": "Включается кнопкой «Играть» или сам, это есть в настройках. Звук не записывает и не отправляет"
     }
    ],
+   "status": "Проверено в игре: работает.",
    "files": [
     {
      "name": "pakchunk991-Windows_P.pak",
@@ -441,19 +464,20 @@
   {
    "id": "wheel",
    "name": "Руль и джойстик",
-   "version": "1.3.0",
-   "date": "30.12.2026",
+   "version": "1.4.0",
+   "date": "01.01.2027",
    "summary": "Играй с рулём, педалями или джойстиком. Меню на F4: что крутить и что нажимать, выбираешь сам. Вышел из машины, и левый стик ходит, а правый крутит камеру.",
    "game": [
     "1d4882d76063819533617eb1aec30e10ad0734ca",
     "e4ab27ba79f2508d4d8d5dbd32d60c6affe4a75a",
-    "bd3d554aad976d7bd09f77073b889460ef199261"
+    "bd3d554aad976d7bd09f77073b889460ef199261",
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
    ],
    "tool": {
     "name": "HassleWheel.exe",
-    "url": "wheel-1.3.0-HassleWheel.exe",
-    "sha256": "d8d8dcaffdbf9c56e26954e7b75dfd8c4790e5af6b24f4065937bc23b6712ed3",
-    "size": 403968
+    "url": "wheel-1.4.0-HassleWheel.exe",
+    "sha256": "9c07792a5a2f008c759cbf49328ca4b6d2c59b527de47e1a6c2f10a916c2edef",
+    "size": 417792
    },
    "highlights": [
     {
@@ -465,17 +489,19 @@
      "text": "Левый стик ходит, правый крутит камеру. Правый курок прыгает, левый бежит"
     },
     {
-     "title": "Плавный ход",
-     "text": "Нужен драйвер ViGEmBus. Без него руль работает как клавиши W, A, S, D"
+     "title": "Вибрация",
+     "text": "Трясёт при ударе, смене передачи и у камеры. Силу ставишь в меню F4, «Чувствительность»"
     }
    ],
+   "status": "Джойстик проверен в игре. На настоящем руле ещё никто не проверял, напиши, если у тебя есть руль.",
    "files": [
     {
      "name": "pakchunk995-Windows_P.pak",
-     "url": "wheel-1.3.0-pakchunk995-Windows_P.pak",
-     "sha256": "10b02abaa5c51124def40cf08ac7062cb22a4287cd7154129d7bc971e1412639",
-     "size": 21806,
+     "url": "wheel-1.4.0-pakchunk995-Windows_P.pak",
+     "sha256": "db03f66426a2d2ae6f5c833fbf023db2b1412e6018f991316151f928230439b0",
+     "size": 22316,
      "old": [
+      "10b02abaa5c51124def40cf08ac7062cb22a4287cd7154129d7bc971e1412639",
       "738624f716c50c1795af1a6d3f1a453e340a5ebf928aa5f94f655a06144b1d4c",
       "cd4ed96822d59b9c0fffffd998c82691bf07cc6b6b252ad7e341b2ee1a5527a8",
       "d410bbf916aaeb53133b076fe0936258825bb02f1b4f4a4b1b1b2f9ee01d2874",
@@ -484,14 +510,14 @@
     },
     {
      "name": "pakchunk995-Windows_P.ucas",
-     "url": "wheel-1.3.0-pakchunk995-Windows_P.ucas",
+     "url": "wheel-1.4.0-pakchunk995-Windows_P.ucas",
      "sha256": "ccd7e3b94614894a1131e68d15303e19ff35f41c642fddae8c75aa9afd6660ad",
      "size": 64,
      "old": []
     },
     {
      "name": "pakchunk995-Windows_P.utoc",
-     "url": "wheel-1.3.0-pakchunk995-Windows_P.utoc",
+     "url": "wheel-1.4.0-pakchunk995-Windows_P.utoc",
      "sha256": "1c470c96836f36701aa8d2450c61e6f38ef7c56289a86d7af8d388b87afbf7a2",
      "size": 240,
      "old": []
@@ -499,10 +525,162 @@
    ],
    "cover": {
     "name": "cover.jpg",
-    "url": "wheel-1.3.0-cover.jpg",
+    "url": "wheel-1.4.0-cover.jpg",
     "sha256": "bd07f1c067b6762c6ab27b6693694e81f6ecc377645608e556feb80cfa89202c",
     "size": 27689
    }
+  },
+  {
+   "id": "brand",
+   "name": "Настоящие марки",
+   "version": "0.9.0",
+   "date": "02.01.2027",
+   "summary": "Значки на машинах и названия в меню становятся как у настоящих марок. Меняется только твоя картинка, другие игроки ничего не видят.",
+   "status": "В игре ещё не проверено, только на тестах: файлы собраны правильно, меняются только картинки и названия.",
+   "beta": true,
+   "strict": true,
+   "game": [
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
+   ],
+   "highlights": [
+    {
+     "title": "Значки",
+     "text": "Больше ста эмблем на кузове и в меню"
+    },
+    {
+     "title": "Названия",
+     "text": "Вместо выдуманных марок настоящие"
+    },
+    {
+     "title": "Не мешает",
+     "text": "Скорость, цена и вид машины остаются прежними"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk988-Windows_P.pak",
+     "url": "brand-0.9.0-pakchunk988-Windows_P.pak",
+     "sha256": "5f87f7cc7288b070fa739480e5a1757a905ca1eda4d8c02535793e0d0a2c0aa1",
+     "size": 1328358,
+     "old": []
+    },
+    {
+     "name": "pakchunk988-Windows_P.ucas",
+     "url": "brand-0.9.0-pakchunk988-Windows_P.ucas",
+     "sha256": "e9f8948d44f1d789722781e6899e60cf6ef425247bcbf32ebd8a289c10da72b9",
+     "size": 14821264,
+     "old": [],
+     "gz": true,
+     "parts": [
+      {
+       "url": "brand-0.9.0-pakchunk988-Windows_P.ucas.1",
+       "size": 2579016
+      }
+     ]
+    },
+    {
+     "name": "pakchunk988-Windows_P.utoc",
+     "url": "brand-0.9.0-pakchunk988-Windows_P.utoc",
+     "sha256": "243a7a6e358a35f363f3dd14fe9c074c85493facbce3d172a254e662efd051c9",
+     "size": 14660,
+     "old": []
+    }
+   ],
+   "cover": {
+    "name": "cover.jpg",
+    "url": "brand-0.9.0-cover.jpg",
+    "sha256": "0fff578c5d9e015e3afa096a7ef9057e3b1e22e9bcdd7df416cc934b62d60780",
+    "size": 98601
+   }
+  },
+  {
+   "id": "fp",
+   "name": "Вид от 1 лица",
+   "version": "0.9.0",
+   "date": "02.01.2027",
+   "summary": "Камера из глаз в машине и пешком, по клавише V, как в игре. В кабине живые приборы и руки на руле. Вместе с ним идёт счётчик FPS.",
+   "status": "Включается в игре, но последние исправления камеры, тонировки и снега в игре ещё не проверены. Живые стрелки прямо на панели машины пока у BMW E46 и классического Range Rover.",
+   "beta": true,
+   "strict": true,
+   "game": [
+    "e5d7d45ce794b61e9e666fc5e0d259c94eca5190"
+   ],
+   "highlights": [
+    {
+     "title": "Настройки на F12",
+     "text": "Тонировка, снег на стекле, камера и руки. У каждой машины свои"
+    },
+    {
+     "title": "Режим толпы",
+     "text": "Много людей и 10 FPS: сам убирает облака и тени, потом возвращает. Клавиша F6"
+    },
+    {
+     "title": "Счётчик FPS",
+     "text": "Маленький график сверху. Спрятать и показать можно на F5"
+    }
+   ],
+   "files": [
+    {
+     "name": "pakchunk989-Windows_P.pak",
+     "url": "fp-0.9.0-pakchunk989-Windows_P.pak",
+     "sha256": "9d02084ea99be5d70249994396cd49bdee28b23ccf609bf61e4098956a3f64ec",
+     "size": 15062,
+     "old": []
+    },
+    {
+     "name": "pakchunk989-Windows_P.ucas",
+     "url": "fp-0.9.0-pakchunk989-Windows_P.ucas",
+     "sha256": "a7f41687af3ce9056f6fcbb853704c3c7241ea2e30d4aa396783093ff00059ce",
+     "size": 64,
+     "old": []
+    },
+    {
+     "name": "pakchunk989-Windows_P.utoc",
+     "url": "fp-0.9.0-pakchunk989-Windows_P.utoc",
+     "sha256": "6e3de4a56b20c6e55d03c8d9d5827eab8eed1a01c2cf74ea8f9ee4522aff90d4",
+     "size": 240,
+     "old": []
+    },
+    {
+     "name": "pakchunk999-Windows_P.pak",
+     "url": "fp-0.9.0-pakchunk999-Windows_P.pak",
+     "sha256": "3459df26cbb5c755aace285d9b9cbb46b6cf9bbddb371f6edd002520f2fc9c88",
+     "size": 17822388,
+     "old": [],
+     "gz": false,
+     "parts": [
+      {
+       "url": "fp-0.9.0-pakchunk999-Windows_P.pak.1",
+       "size": 9000000
+      },
+      {
+       "url": "fp-0.9.0-pakchunk999-Windows_P.pak.2",
+       "size": 8822388
+      }
+     ]
+    },
+    {
+     "name": "pakchunk999-Windows_P.ucas",
+     "url": "fp-0.9.0-pakchunk999-Windows_P.ucas",
+     "sha256": "941b5ef8bf2e4298bac0d2a09b5a003ba36febaa04ed06aaad9892ff977cfee9",
+     "size": 5273952,
+     "old": [],
+     "gz": true,
+     "parts": [
+      {
+       "url": "fp-0.9.0-pakchunk999-Windows_P.ucas.1",
+       "size": 979101
+      }
+     ]
+    },
+    {
+     "name": "pakchunk999-Windows_P.utoc",
+     "url": "fp-0.9.0-pakchunk999-Windows_P.utoc",
+     "sha256": "d43d29447f731b15023d0cca88e55c1771c44b5413777c9e986a1cf1e5e5708b",
+     "size": 1266,
+     "old": []
+    }
+   ]
   }
  ]
 }
